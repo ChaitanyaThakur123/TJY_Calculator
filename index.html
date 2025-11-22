@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jewellery Calculator</title>
+
+<link rel="stylesheet" href="style.css" />
+<script src="script.js"></script>
+
+</head>
+
+<body>
+
+<!-- MAIN BUTTONS -->
+<div class="overlay-buttons">
+    <button onclick="openPopup('Gold')">GOLD BILL</button>
+    <button onclick="openPopup('Silver')">SILVER BILL</button>
+</div>
+
+<!-- POPUP -->
+<div id="popupForm" class="popup">
+
+    <div class="popup-header">
+        <span class="close-btn" onclick="closePopup()">X</span>
+
+        <div class="date-box">
+            <label>Date:</label>
+            <input type="text" id="billDate" readonly />
+        </div>
+    </div>
+
+    <h2 id="title"></h2>
+
+    <button onclick="addRow()">Add Form</button>
+    <button onclick="printBill()" class="print-btn">Print / Save PDF</button>
+
+    <div id="formRows"></div>
+
+    <h3 id="subTotalBlock">Sub Total: 0</h3>
+</div>
+
+</body>
+</html>
